@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>PALABRAS BONITAS FUNCIÓN FLECHA </title>
+    
+    <style>
+        /* Forzamos el color del placeholder en todos los navegadores */
+        .input-personalizado::placeholder {
+            color: #15803d !important; /* green-700 */
+            opacity: 0.7 !important;
+        }
+
+        /* Internet Explorer 10-11 */
+        .input-personalizado:-ms-input-placeholder {
+            color: #15803d !important;
+            opacity: 0.7 !important;
+        }
+
+        /* Microsoft Edge */
+        .input-personalizado::-ms-input-placeholder {
+            color: #15803d !important;
+            opacity: 0.7 !important;
+        }
+    </style>
+</head>
+<body class="w-full mx-auto bg-linear-to-r from-green-300 to-green-200">
+
+    <!-- HEADER: Consistente con toda la serie de documentos -->
+    <header class="w-full border-4 rounded-2xl border-green-700 border-dashed mt-2 px-4 py-4 bg-linear-to-r from-green-600 to-green-100 mx-auto sm:w-full sm:border-6 sm:py-5 md:w-full md:border-8 md:py-6 lg:w-full lg:max-w-[900px] lg:ml-14 lg:mr-20 lg:py-7 xl:w-full xl:max-w-[1100px] xl:py-8 2xl:max-w-[1600px] 2xl:ml-auto 2xl:mr-auto 2xl:py-10">
+        <h1 class="text-center text-green-900 font-bold leading-tight text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl">
+            PALABRAS BONITAS FUNCIÓN FLECHA 
+        </h1>
+    </header>
+ 
+    <!-- MAIN -->
+    <main class="max-w-[1920px] mx-auto px-4 pb-12 w-full sm:w-full md:w-full lg:w-full xl:w-full">
+
+        <!-- DETAILS -->
+        <details class="mt-8 mb-8 rounded-2xl bg-green-50 border border-green-200 sm:mt-10 sm:mb-10 md:mt-12 md:mb-12 lg:mt-14 lg:mb-14 xl:mt-16 xl:mb-16">
+            <summary class="bg-linear-to-r from-green-800 to-green-600 rounded-2xl text-white p-3 font-bold cursor-pointer transition-all focus:outline-none text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl">
+                4.3. Palabras bonitas
+            </summary>
+            <p class="p-4 text-green-900 leading-relaxed text-sm sm:text-base md:text-md lg:text-lg xl:text-xl">
+                Los estudios lingüísticos modernos dicen que las palabras más bonitas del diccionario son aquellas que 
+                contienen 9 letras y empiezan por la letra H, o bien, contienen 5 letras y empiezan por la letra P. <br><br>
+                Haz un programa que pida una palabra e indique en un párrafo si la palabra es bonita o no (según el patrón explicado previamente).
+            </p>
+        </details>
+
+        <div class="flex flex-col items-center gap-8 mt-4 sm:gap-10 md:gap-12 lg:gap-14 xl:gap-16">
+            
+            <!-- CONTENEDOR PRINCIPAL -->
+            <div class="flex flex-col items-center gap-4 border-2 rounded-2xl bg-green-600 border-green-700 shadow-sm w-full p-5 md:w-11/12 md:p-6 lg:flex-row lg:flex-nowrap lg:p-7 xl:w-3/4 xl:p-8 2xl:w-full 2xl:max-w-[1600px] 2xl:p-8">
+        
+                <!-- Label identificativo -->
+                <label class="text-white font-bold text-center text-sm sm:text-base md:text-lg lg:text-sm xl:text-base 2xl:text-2xl lg:text-left" for="palabra">
+                    Introduce una palabra:
+                </label>
+
+                <!-- Input de Texto -->
+                <input class="border-2 text-sm rounded-2xl border-green-700 bg-green-100 text-center text-green-950 font-extrabold p-2.5 input-personalizado focus:outline-none w-full
+                 sm:text-base md:text-lg lg:w-48 lg:flex-none lg:text-sm lg:p-1.5 xl:w-56 xl:flex-none xl:text-sm xl:p-1.5 2xl:w-auto 2xl:flex-1 2xl:text-2xl 2xl:p-2.5" 
+                       type="text" id="palabra" placeholder="Escribe aquí...">
+
+                <!-- SUB-CONTENEDOR ACCIÓN -->
+                <div class="flex flex-col items-center gap-3 w-full lg:flex-row lg:gap-4 lg:flex-1 2xl:flex-row 2xl:flex-nowrap">
+                    
+
+                <button class="border-2 rounded-2xl border-green-700 text-white font-bold bg-green-700 cursor-pointer transition-all duration-300 ease-in-out
+                     hover:shadow-xl  hover:shadow-green-400  hover:scale-105 active:scale-95 shadow-sm px-6 py-2.5 w-auto sm:w-auto md:w-auto lg:w-auto lg:text-sm lg:px-4 lg:py-1.5 
+                      xl:w-auto xl:text-sm xl:px-4 xl:py-1.5 2xl:w-auto 2xl:text-2xl 2xl:px-8 2xl:py-2.5 "    type="button" onclick="mostrar()">Mostrar</button>
+
+                <p class="pl-6 text-white font-bold" id="resultado"></p>
+                   
+                </div>
+
+            </div>
+            
+            <!-- Contenedor de la Imagen Inferior: Escala mucho más grande en todas las resoluciones -->
+            <div class="w-full px-4 flex justify-center sm:w-11/12 md:w-4/5 lg:w-2/3 xl:w-1/2 max-w-[600px]">
+                <img class="w-full h-auto object-contain rounded-2xl drop-shadow-lg border-2 border-dashed border-green-700 bg-white/20 p-2" src="imagenes/logotipo.png" alt="imagen de palabras"/>
+            </div>
+         
+
+            </div>    
+
+    <script src="js/bonitas.js"></script>
+    
+</body>
+</html>
